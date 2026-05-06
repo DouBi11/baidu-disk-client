@@ -18,6 +18,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-name/baidu-disk-client"
-Repository = "https://github.com/your-name/baidu-disk-client"
-Issues = "https://github.com/your-name/baidu-disk-client/issues"
+Homepage = "https://github.com/DouBi11/baidu-disk-client"
+Repository = "https://github.com/DouBi11/baidu-disk-client"
+Issues = "https://github.com/DouBi11/baidu-disk-client/issues"
+
