@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "baidu-disk-client"
+version = "0.1.0"
+description = "A simple Baidu Netdisk client for upload, download, and file listing."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "LICENSE" }
+authors = [
+  { name = "Maybe" }
+]
+dependencies = [
+  "requests>=2.31.0",
+  "tqdm>=4.66.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/your-name/baidu-disk-client"
+Repository = "https://github.com/your-name/baidu-disk-client"
+Issues = "https://github.com/your-name/baidu-disk-client/issues"

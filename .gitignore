@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+dist/
+build/
+*.egg-info/
+
+.env
+bd_trans.json
+*.token.json
+
+.idea/
+.vscode/
