@@ -5,7 +5,8 @@
             AppKey
             ScretKey
     3. 获取access token
-        https://openapi.baidu.com/oauth/2.0/authorize?response_type=code&client_id=ZS1kAXCy9xy20DjrBHO6gWDAEZwffYLI&redirect_uri=oob&scope=basic,netdisk
+        https://openapi.baidu.com/oauth/2.0/authorize?response_type=code&client_id={}&redirect_uri=oob&scope=basic,netdisk
+        client_id is APP_KEY
         点击同意授权
         得到授权码
     4. 用授权码 获取access token
